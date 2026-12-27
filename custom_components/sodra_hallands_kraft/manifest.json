@@ -1,0 +1,12 @@
+{
+  "domain": "sodra_hallands_kraft",
+  "name": "Södra Hallands Kraft",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://www.sodrahallandskraft.se/kundservice/mina-sidor/",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

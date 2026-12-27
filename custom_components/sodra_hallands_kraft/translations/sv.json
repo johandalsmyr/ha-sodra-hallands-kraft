@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Södra Hallands Kraft",
+        "description": "Logga in med samma kundnummer och lösenord som på Mina sidor. BankID fungerar inte här.",
+        "data": {
+          "username": "Kundnummer",
+          "password": "Lösenord"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Logga in igen",
+        "description": "Mina sidor godkänner inte längre inloggningen. Ange lösenordet igen.",
+        "data": {
+          "password": "Lösenord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Fel kundnummer eller lösenord.",
+      "captcha": "Portalen kräver captcha, så automatisk inloggning går inte just nu.",
+      "two_factor": "Kontot har tvåstegsverifiering, som integrationen inte stöder.",
+      "locked": "Kontot är låst. Lås upp det på Mina sidor först.",
+      "cannot_connect": "Kunde inte hämta data från portalen. Se loggen."
+    },
+    "abort": {
+      "already_configured": "Kontot är redan tillagt.",
+      "reauth_successful": "Inloggningen är uppdaterad."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_day": {
+        "name": "Senaste dygnet"
+      },
+      "month": {
+        "name": "Denna månad"
+      },
+      "data_until": {
+        "name": "Data till och med"
+      }
+    }
+  }
+}

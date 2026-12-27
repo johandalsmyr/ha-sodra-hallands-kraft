@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Södra Hallands Kraft",
+        "description": "Log in with the customer number and password you use on Mina sidor. BankID does not work here.",
+        "data": {
+          "username": "Customer number",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log in again",
+        "description": "The portal no longer accepts the login. Enter the password again.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong customer number or password.",
+      "captcha": "The portal requires a captcha, so automatic login is not possible right now.",
+      "two_factor": "The account uses two-factor authentication, which is not supported.",
+      "locked": "The account is locked. Unlock it on Mina sidor first.",
+      "cannot_connect": "Could not fetch data from the portal. See the log."
+    },
+    "abort": {
+      "already_configured": "The account is already added.",
+      "reauth_successful": "The login has been updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_day": {
+        "name": "Latest day"
+      },
+      "month": {
+        "name": "This month"
+      },
+      "data_until": {
+        "name": "Data until"
+      }
+    }
+  }
+}
